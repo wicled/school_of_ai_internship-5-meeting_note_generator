@@ -1,0 +1,14 @@
+# Virtual environments
+venv/
+.env/
+
+# Python
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
